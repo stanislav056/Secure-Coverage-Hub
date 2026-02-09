@@ -88,13 +88,13 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-primary text-primary-foreground py-16">
+      <footer className="bg-slate-900 text-slate-200 py-16">
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
-              <h3 className="font-heading font-bold text-2xl mb-6">SecureGuard</h3>
-              <p className="text-primary-foreground/70 leading-relaxed">
-                Your trusted partner in protection. Serving families and businesses since 1995.
+              <h3 className="font-heading font-bold text-2xl mb-6 text-white">S&V Insurance</h3>
+              <p className="text-slate-400 leading-relaxed">
+                Your trusted partner in protection. Providing modern insurance solutions for the next generation.
               </p>
             </div>
             <div>
@@ -124,9 +124,9 @@ export default function Home() {
               </ul>
             </div>
           </div>
-          <Separator className="bg-white/10 mb-8" />
-          <div className="text-center text-primary-foreground/50 text-sm">
-            © 2024 SecureGuard Insurance. All rights reserved.
+          <Separator className="bg-slate-800 mb-8" />
+          <div className="text-center text-slate-500 text-sm">
+            © 2026 S&V Insurance Group. All rights reserved.
           </div>
         </div>
       </footer>

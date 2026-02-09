@@ -38,39 +38,39 @@
 }
 
 :root {
-  /* Deep Royal Blue Primary */
-  --primary: 220 50% 25%;
+  /* Lighter Blue Branding */
+  --primary: 200 85% 45%;
   --primary-foreground: 0 0% 100%;
 
   /* Clean White/Off-white Backgrounds */
-  --background: 210 20% 98%;
-  --foreground: 220 40% 10%;
+  --background: 210 40% 98%;
+  --foreground: 215 50% 15%;
 
   /* Soft Surfaces */
   --card: 0 0% 100%;
-  --card-foreground: 220 40% 10%;
+  --card-foreground: 215 50% 15%;
   
   --popover: 0 0% 100%;
-  --popover-foreground: 220 40% 10%;
+  --popover-foreground: 215 50% 15%;
 
-  /* Emerald Green Secondary (Growth/Safety) */
-  --secondary: 150 40% 96%;
-  --secondary-foreground: 155 70% 30%;
+  /* Soft Sky Blue Secondary */
+  --secondary: 200 90% 96%;
+  --secondary-foreground: 200 80% 30%;
 
   /* Muted Grays */
   --muted: 210 20% 96%;
   --muted-foreground: 215 20% 45%;
 
-  /* Accent - Gold/Orange for emphasis */
-  --accent: 35 90% 96%;
-  --accent-foreground: 30 80% 40%;
+  /* Accent - Soft Blue */
+  --accent: 195 90% 94%;
+  --accent-foreground: 200 80% 35%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
 
   --border: 214.3 31.8% 91.4%;
   --input: 214.3 31.8% 91.4%;
-  --ring: 220 50% 25%;
+  --ring: 200 85% 45%;
   
   --radius: 0.5rem;
   
